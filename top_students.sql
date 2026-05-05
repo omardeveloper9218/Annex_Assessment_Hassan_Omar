@@ -1,0 +1,1 @@
+Select ID, NAME from STUDENT Order bY SCORE DeSC, ID ASC LIMIT 3;
